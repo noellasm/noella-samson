@@ -1,0 +1,12 @@
+#python cache
+__pycache__/
+*.pyc
+*.save
+
+#enviroment files
+.env
+.venv/
+
+#streamlit secrets
+.streamlit/secrets.toml
+
